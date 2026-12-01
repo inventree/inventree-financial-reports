@@ -19,6 +19,8 @@ Each report appears as a panel on the relevant InvenTree page and shows:
 
 Found on the **Sales** page, in the **Sales Reports** panel.
 
+![Sales Reports panel](docs/sales.png)
+
 Sales are counted **when goods ship**:
 
 - Stock allocated to a sales order line counts on the date its shipment was shipped. Its value is the allocated quantity × sale price, less any line discount.
@@ -30,6 +32,8 @@ Breakdowns are **Sales by Customer** and **Sales by Product**.
 ### Purchasing Reports
 
 Found on the **Purchasing** page, in the **Purchasing Reports** panel.
+
+![Purchasing Reports panel](docs/purchasing.png)
 
 Purchases are counted **when the order is placed**:
 
